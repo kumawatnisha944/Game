@@ -1,0 +1,68 @@
+/* General page style */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1d2b64, #f8cdda);
+    color: #fff;
+    text-align: center;
+}
+
+/* Header styling */
+header {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 30px 10px;
+    font-size: 1.8rem;
+    color: #ffeb3b;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    letter-spacing: 1px;
+}
+
+/* Main content styling */
+main {
+    margin-top: 40px;
+}
+
+main div h4 {
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 15px auto;
+    padding: 20px;
+    width: 300px;
+    border-radius: 15px;
+    font-size: 1.3rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 6px 10px rgba(0,0,0,0.2);
+}
+
+main div h4:hover {
+    background-color: #ff6f61;
+    color: #fff;
+    transform: scale(1.05);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.3);
+}
+
+/* Footer styling */
+footer {
+    margin-top: 50px;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 20px 10px;
+    font-size: 1rem;
+    color: #ffc107;
+    box-shadow: 0 -3px 8px rgba(0,0,0,0.4);
+    letter-spacing: 0.5px;
+}
+
+/* front page backgroung img.*/
+.backimg{
+    
+    background-image: url('backimg.png'); /* Replace with your image path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 50px 0;
+    min-height: 70vh;
+    backdrop-filter: brightness(0.9);
+    border-radius: 20px;
+
+}
